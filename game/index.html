@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA SALVAGE</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #04040f;
+    display: flex; align-items: center; justify-content: center;
+    font-family: monospace, sans-serif;
+  }
+  #wrap { position: relative; }
+  canvas {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    image-rendering: auto;
+    background: #04040f;
+    cursor: crosshair;
+  }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -26px;
+    text-align: center; color: #5a7a96; font-size: 12px; letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hint">MOUSE STEERS &nbsp;·&nbsp; CLICK / SPACE FIRES &nbsp;·&nbsp; SHIFT BOMB &nbsp;·&nbsp; P PAUSE &nbsp;·&nbsp; M MUTE</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
